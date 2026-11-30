@@ -1,0 +1,1 @@
+This is mainly a go reimplementation of [github.com/sjp761/maxima](https://github.com/sjp761/maxima) for fun. Nothing to see here really
